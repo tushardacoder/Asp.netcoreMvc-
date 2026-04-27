@@ -3,8 +3,64 @@
   "WorkspaceRootPath": "E:\\Asp.netcoreMvc-\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{74FFE647-713C-4D04-B8F6-D5FA438AF47A}|Web_dev_practice\\Web_dev_practice.csproj|e:\\asp.netcoremvc-\\web_dev_practice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{74FFE647-713C-4D04-B8F6-D5FA438AF47A}|Web_dev_practice\\Web_dev_practice.csproj|solutionrelative:web_dev_practice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|e:\\asp.netcoremvc-\\asp.netcorepractise\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|solutionrelative:asp.netcorepractise\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|e:\\asp.netcoremvc-\\asp.netcorepractise\\views\\test\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|solutionrelative:asp.netcorepractise\\views\\test\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|e:\\asp.netcoremvc-\\asp.netcorepractise\\models\\testhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|solutionrelative:asp.netcorepractise\\models\\testhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|e:\\asp.netcoremvc-\\asp.netcorepractise\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|solutionrelative:asp.netcorepractise\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|e:\\asp.netcoremvc-\\asp.netcorepractise\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|solutionrelative:asp.netcorepractise\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|e:\\asp.netcoremvc-\\asp.netcorepractise\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|solutionrelative:asp.netcorepractise\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|e:\\asp.netcoremvc-\\asp.netcorepractise\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|solutionrelative:asp.netcorepractise\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|e:\\asp.netcoremvc-\\asp.netcorepractise\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|solutionrelative:asp.netcorepractise\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|e:\\asp.netcoremvc-\\asp.netcorepractise\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|solutionrelative:asp.netcorepractise\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|e:\\asp.netcoremvc-\\asp.netcorepractise\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|solutionrelative:asp.netcorepractise\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|e:\\asp.netcoremvc-\\asp.netcorepractise\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|solutionrelative:asp.netcorepractise\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|e:\\asp.netcoremvc-\\asp.netcorepractise\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|solutionrelative:asp.netcorepractise\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|e:\\asp.netcoremvc-\\asp.netcorepractise\\views\\shared\\_layout1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|solutionrelative:asp.netcorepractise\\views\\shared\\_layout1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|e:\\asp.netcoremvc-\\asp.netcorepractise\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{996080AC-096E-47BD-BA9A-D5E46D836E9A}|ASP.NetCorePractise\\ASP.NetCorePractise.csproj|solutionrelative:asp.netcorepractise\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Asp.netcoreMvc-\\Web_dev_practice\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Web_dev_practice\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,6 +75,188 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "ASP.NetCorePractise\\Controllers\\TestController.cs",
+              "ToolTip": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Controllers\\TestController.cs",
+              "RelativeToolTip": "ASP.NetCorePractise\\Controllers\\TestController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T09:49:58.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TestHome.cs",
+              "DocumentMoniker": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Models\\TestHome.cs",
+              "RelativeDocumentMoniker": "ASP.NetCorePractise\\Models\\TestHome.cs",
+              "ToolTip": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Models\\TestHome.cs",
+              "RelativeToolTip": "ASP.NetCorePractise\\Models\\TestHome.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T09:48:55.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ASP.NetCorePractise\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ASP.NetCorePractise\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T08:52:50.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Program.cs",
+              "RelativeDocumentMoniker": "ASP.NetCorePractise\\Program.cs",
+              "ToolTip": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Program.cs",
+              "RelativeToolTip": "ASP.NetCorePractise\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T08:43:20.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ASP.NetCorePractise\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ASP.NetCorePractise\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T08:49:21.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ASP.NetCorePractise\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ASP.NetCorePractise\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T09:21:25.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Views\\Test\\Index.cshtml",
+              "RelativeDocumentMoniker": "ASP.NetCorePractise\\Views\\Test\\Index.cshtml",
+              "ToolTip": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Views\\Test\\Index.cshtml",
+              "RelativeToolTip": "ASP.NetCorePractise\\Views\\Test\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T09:50:31.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "ASP.NetCorePractise\\Views\\_ViewImports.cshtml",
+              "ToolTip": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "ASP.NetCorePractise\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T08:46:32.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "ASP.NetCorePractise\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "ASP.NetCorePractise\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T09:35:42.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "ASP.NetCorePractise\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "ASP.NetCorePractise\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T09:21:23.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "ASP.NetCorePractise\\Models\\ErrorViewModel.cs",
+              "ToolTip": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "ASP.NetCorePractise\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T09:46:13.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "ASP.NetCorePractise\\Views\\_ViewStart.cshtml",
+              "ToolTip": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "ASP.NetCorePractise\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T08:46:31.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout1.cshtml",
+              "DocumentMoniker": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Views\\Shared\\_Layout1.cshtml",
+              "RelativeDocumentMoniker": "ASP.NetCorePractise\\Views\\Shared\\_Layout1.cshtml",
+              "ToolTip": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Views\\Shared\\_Layout1.cshtml",
+              "RelativeToolTip": "ASP.NetCorePractise\\Views\\Shared\\_Layout1.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAswBUAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T09:41:32.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ASP.NetCorePractise\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\Asp.netcoreMvc-\\ASP.NetCorePractise\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ASP.NetCorePractise\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-27T08:44:02.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\Asp.netcoreMvc-\\Web_dev_practice\\Program.cs",
               "RelativeDocumentMoniker": "Web_dev_practice\\Program.cs",
@@ -26,8 +264,7 @@
               "RelativeToolTip": "Web_dev_practice\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-27T08:39:42.19Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-27T08:39:42.19Z"
             }
           ]
         }
